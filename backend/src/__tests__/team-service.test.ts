@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
-import { getMemberById, getTeamOverview, listMembers } from "../team-service";
+import { getMemberById, getTeamOverview, listMembers } from "../team-service.js";
 
-describe("team-service", () => {
+describe("backend team-service", () => {
   it("returns team overview with contact email", () => {
     const team = getTeamOverview();
     expect(team.name).toBe("AI_THUC_CHIEN_2026");

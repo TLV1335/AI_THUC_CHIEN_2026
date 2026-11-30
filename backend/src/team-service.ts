@@ -1,12 +1,17 @@
-import rawSeed from "@/data/team-members.json";
+import { readFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
 import {
   type MemberDetail,
   type MemberSummary,
   type Role,
   type TeamInfo,
   TeamSeedSchema,
-} from "./schemas";
+} from "./schemas.js";
 
+const currentDir = dirname(fileURLToPath(import.meta.url));
+const seedPath = join(currentDir, "data", "team-members.json");
+const rawSeed: unknown = JSON.parse(readFileSync(seedPath, "utf-8"));
 const parsedSeed = TeamSeedSchema.parse(rawSeed);
 
 /**
