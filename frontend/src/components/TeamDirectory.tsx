@@ -89,28 +89,28 @@ export function TeamDirectory() {
       : members.filter((member) => member.role === selectedRole);
 
   return (
-    <div className="min-h-dvh flex flex-col">
+    <div className="flex min-h-dvh flex-col">
       {team && <HeroSection team={team} />}
 
       <main
         id="members"
         className="mx-auto w-full max-w-6xl flex-1 px-4 py-12 sm:px-6 lg:px-8"
       >
-        <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <h2 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
               Đội ngũ thành viên
             </h2>
-            <p className="mt-1 text-sm text-slate-600">
-              Chọn vai trò để lọc nhanh hoặc nhấn <strong>Xem chi tiết</strong> để xem
-              kinh nghiệm và thông tin liên hệ.
+            <p className="mt-1.5 text-sm text-slate-600">
+              Lọc nhanh theo vai trò hoặc chọn <strong>Xem chi tiết</strong> để xem
+              kinh nghiệm, dự án và thông tin liên hệ.
             </p>
           </div>
 
           <div
             role="group"
             aria-label="Lọc theo vai trò"
-            className="flex flex-wrap gap-2"
+            className="inline-flex flex-wrap gap-1 self-start rounded-2xl border border-slate-200 bg-slate-100 p-1 sm:self-auto"
           >
             {FILTER_OPTIONS.map((roleOption) => {
               const isActive = selectedRole === roleOption;
@@ -120,10 +120,10 @@ export function TeamDirectory() {
                   type="button"
                   aria-pressed={isActive}
                   onClick={() => setSelectedRole(roleOption)}
-                  className={`cursor-pointer rounded-xl px-4 py-2 text-sm font-semibold transition ${
+                  className={`cursor-pointer rounded-xl px-4 py-1.5 text-sm font-semibold transition ${
                     isActive
-                      ? "bg-indigo-600 text-white shadow-xs"
-                      : "border border-slate-200 bg-white text-slate-700 hover:bg-slate-100"
+                      ? "bg-white text-indigo-600 shadow-xs"
+                      : "text-slate-600 hover:text-slate-900"
                   }`}
                 >
                   {roleOption}
@@ -141,18 +141,18 @@ export function TeamDirectory() {
             {[0, 1, 2, 3].map((idx) => (
               <div
                 key={idx}
-                className="h-72 animate-pulse rounded-2xl border border-slate-200 bg-white p-6"
+                className="h-72 animate-pulse rounded-2xl border border-slate-200 bg-white p-5"
               >
-                <div className="flex items-center gap-4">
-                  <div className="h-16 w-16 rounded-full bg-slate-200" />
+                <div className="flex items-center gap-3.5">
+                  <div className="h-14 w-14 rounded-full bg-slate-200" />
                   <div className="flex-1 space-y-2">
-                    <div className="h-4 w-12 rounded bg-slate-200" />
-                    <div className="h-5 w-2/3 rounded bg-slate-200" />
+                    <div className="h-4 w-10 rounded bg-slate-200" />
+                    <div className="h-4 w-2/3 rounded bg-slate-200" />
                   </div>
                 </div>
                 <div className="mt-6 space-y-2">
-                  <div className="h-4 w-full rounded bg-slate-200" />
-                  <div className="h-4 w-4/5 rounded bg-slate-200" />
+                  <div className="h-3.5 w-full rounded bg-slate-200" />
+                  <div className="h-3.5 w-4/5 rounded bg-slate-200" />
                 </div>
               </div>
             ))}
@@ -192,7 +192,7 @@ export function TeamDirectory() {
       </main>
 
       <footer className="border-t border-slate-200 bg-white py-6 text-center text-sm text-slate-500">
-        © 2026 {team?.name ?? "AI_THUC_CHIEN_2026"} · Liên hệ:{" "}
+        © 2026 {team?.name ?? "AI Thực Chiến 2026"} · Liên hệ hợp tác:{" "}
         <a
           href={`mailto:${team?.contactEmail ?? "leluongthang861@gmail.com"}`}
           className="font-medium text-indigo-600 hover:underline"

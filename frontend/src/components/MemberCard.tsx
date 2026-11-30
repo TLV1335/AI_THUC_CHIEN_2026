@@ -14,46 +14,46 @@ interface MemberCardProps {
 
 export function MemberCard({ member, onSelect }: MemberCardProps) {
   return (
-    <article className="flex min-w-0 flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-xs transition hover:-translate-y-0.5 hover:border-indigo-200 hover:shadow-md">
-      <div className="flex items-center gap-4">
+    <article className="member-card min-w-0 rounded-2xl border border-slate-200 bg-white p-5 shadow-xs transition hover:-translate-y-0.5 hover:border-indigo-200 hover:shadow-md">
+      <header className="flex min-w-0 items-center gap-3.5">
         <img
           src={member.avatarUrl}
           alt={`Ảnh đại diện của ${member.name}`}
-          width={64}
-          height={64}
-          className="aspect-square h-16 w-16 shrink-0 rounded-full border border-slate-200 bg-slate-100 object-cover"
+          width={56}
+          height={56}
+          className="aspect-square h-14 w-14 shrink-0 rounded-full border border-slate-200 bg-slate-100 object-cover"
         />
         <div className="min-w-0">
           <span
-            className={`inline-flex items-center rounded-md px-2 py-0.5 text-xs font-semibold ring-1 ring-inset ${ROLE_BADGE_STYLES[member.role]}`}
+            className={`inline-flex items-center rounded-md px-2 py-0.5 text-[11px] font-semibold tracking-wide ring-1 ring-inset ${ROLE_BADGE_STYLES[member.role]}`}
           >
             {member.role}
           </span>
-          <h3 className="mt-1 truncate text-lg font-semibold text-slate-900">
+          <h3 className="mt-1 truncate text-base font-bold text-slate-900">
             {member.name}
           </h3>
           <p className="truncate text-xs font-medium text-slate-500">
             {member.roleTitle}
           </p>
         </div>
-      </div>
+      </header>
 
-      <p className="mt-4 flex-1 text-sm leading-relaxed text-slate-600">
+      <p className="text-sm leading-relaxed text-slate-600">
         {member.shortBio}
       </p>
 
-      <ul className="mt-4 flex flex-wrap gap-1.5" aria-label="Kỹ năng nổi bật">
+      <ul className="tag-list" aria-label="Kỹ năng nổi bật">
         {member.skills.map((skill) => (
           <li
             key={skill}
-            className="rounded-lg bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700"
+            className="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700"
           >
             {skill}
           </li>
         ))}
       </ul>
 
-      <footer className="mt-6 pt-4 border-t border-slate-100">
+      <footer className="border-t border-slate-100 pt-4">
         <button
           type="button"
           onClick={() => onSelect(member.id)}

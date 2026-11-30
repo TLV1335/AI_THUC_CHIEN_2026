@@ -80,9 +80,9 @@ export function MemberDetailDialog({
       onClose={onClose}
       className="m-auto w-[calc(100%-2rem)] max-w-2xl rounded-2xl border border-slate-200 bg-white p-0 text-slate-900 shadow-2xl"
     >
-      <div className="flex items-start justify-between gap-4 border-b border-slate-100 px-6 py-5">
-        <h1 id="member-dialog-title" className="text-xl font-bold text-slate-900">
-          {member ? `${member.name} (${member.role})` : "Hồ sơ thành viên"}
+      <div className="flex items-center justify-between gap-4 border-b border-slate-100 px-6 py-4">
+        <h1 id="member-dialog-title" className="text-lg font-bold text-slate-900 sm:text-xl">
+          {member ? `${member.name} · ${member.role}` : "Hồ sơ thành viên"}
         </h1>
         <button
           type="button"
@@ -94,7 +94,7 @@ export function MemberDetailDialog({
         </button>
       </div>
 
-      <div className="max-h-[75dvh] overflow-y-auto px-6 py-5">
+      <div className="dialog-scroll-body max-h-[75dvh] overflow-y-auto px-6 py-5">
         {isLoading && (
           <div className="space-y-3 py-4" aria-live="polite">
             <div className="h-5 w-1/2 animate-pulse rounded bg-slate-200" />
@@ -115,23 +115,25 @@ export function MemberDetailDialog({
               <img
                 src={member.avatarUrl}
                 alt={`Ảnh đại diện của ${member.name}`}
-                width={72}
-                height={72}
-                className="aspect-square h-18 w-18 rounded-full border border-slate-200 bg-slate-100 object-cover"
+                width={68}
+                height={68}
+                className="aspect-square h-17 w-17 rounded-full border border-slate-200 bg-slate-100 object-cover"
               />
-              <div>
+              <div className="min-w-0 flex-1">
                 <p className="text-sm font-semibold text-indigo-600">
                   {member.roleTitle}
                 </p>
-                <p className="mt-1 text-sm text-slate-600">{member.shortBio}</p>
+                <p className="mt-1 text-sm leading-relaxed text-slate-600">
+                  {member.shortBio}
+                </p>
               </div>
             </div>
 
             <section>
-              <h2 className="text-sm font-semibold tracking-wide text-slate-900 uppercase">
+              <h2 className="text-xs font-bold tracking-wider text-slate-500 uppercase">
                 Kinh nghiệm nổi bật
               </h2>
-              <ul className="mt-2 list-disc space-y-1.5 pl-5 text-sm text-slate-700">
+              <ul className="mt-2.5 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-slate-700">
                 {member.experience.map((item) => (
                   <li key={item}>{item}</li>
                 ))}
@@ -140,10 +142,10 @@ export function MemberDetailDialog({
 
             {member.featuredProjects.length > 0 && (
               <section>
-                <h2 className="text-sm font-semibold tracking-wide text-slate-900 uppercase">
+                <h2 className="text-xs font-bold tracking-wider text-slate-500 uppercase">
                   Dự án tiêu biểu
                 </h2>
-                <div className="mt-2 space-y-3">
+                <div className="mt-2.5 space-y-3">
                   {member.featuredProjects.map((project) => (
                     <div
                       key={project.name}
@@ -155,7 +157,7 @@ export function MemberDetailDialog({
                       <p className="mt-1 text-sm text-slate-600">
                         {project.roleInProject}
                       </p>
-                      <div className="mt-2 flex flex-wrap gap-1.5">
+                      <div className="mt-2.5 flex flex-wrap gap-1.5">
                         {project.techStack.map((tech) => (
                           <span
                             key={tech}
@@ -172,10 +174,10 @@ export function MemberDetailDialog({
             )}
 
             <section>
-              <h2 className="text-sm font-semibold tracking-wide text-slate-900 uppercase">
-                Liên hệ trực tiếp
+              <h2 className="text-xs font-bold tracking-wider text-slate-500 uppercase">
+                Liên hệ hợp tác
               </h2>
-              <div className="mt-3 flex flex-wrap gap-3">
+              <div className="mt-3 flex flex-wrap gap-2.5">
                 {member.contactLinks.email && (
                   <a
                     href={`mailto:${member.contactLinks.email}`}
