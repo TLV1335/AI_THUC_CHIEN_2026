@@ -1,0 +1,115 @@
+{
+  "team": {
+    "name": "AI_THUC_CHIEN_2026",
+    "slogan": "Build fast, ship clean — từ ý tưởng đến sản phẩm hoàn chỉnh.",
+    "description": "Đội ngũ 4 thành viên (PM, BA, FE, BE) phối hợp theo quy trình SDLC tinh gọn, tập trung xây dựng sản phẩm web gọn gàng, tốc độ cao và dễ mở rộng.",
+    "contactEmail": "leluongthang861@gmail.com",
+    "featuredTeamProfile": {
+      "title": "Website giới thiệu Team (PM, BA, FE, BE)",
+      "summary": "Nền tảng giới thiệu tổng quan năng lực đội ngũ và hồ sơ chi tiết từng thành viên với dữ liệu động từ Backend API.",
+      "repository": "https://github.com/TLV1335/AI_THUC_CHIEN_2026"
+    }
+  },
+  "members": [
+    {
+      "id": "pm-01",
+      "name": "Lê Lương Thắng",
+      "role": "PM",
+      "roleTitle": "Product / Project Manager",
+      "avatarUrl": "https://api.dicebear.com/9.x/avataaars/svg?seed=PM-Thang",
+      "shortBio": "Định hướng sản phẩm, chốt phạm vi MVP và điều phối tiến độ sprint giữa các thành viên.",
+      "skills": ["Product Strategy", "MVP Scoping", "Agile / Scrum", "GitHub Projects", "Risk Management"],
+      "experience": [
+        "Điều phối vòng đời SDLC từ PRD đến Release cho dự án Website giới thiệu Team.",
+        "Quản lý backlog, phân rã P0/P1/P2 user stories và theo dõi tiến độ trên GitHub Projects."
+      ],
+      "featuredProjects": [
+        {
+          "name": "Website giới thiệu Team (PM, BA, FE, BE)",
+          "roleInProject": "Chốt phạm vi MVP, ước lượng timeline và điều phối tiến độ giữa BA, FE, BE.",
+          "techStack": ["GitHub Projects", "Open SDLC", "Agile"]
+        }
+      ],
+      "contactLinks": {
+        "email": "leluongthang861@gmail.com",
+        "github": "https://github.com/TLV1335",
+        "linkedin": "https://linkedin.com/in/tlv1335-pm"
+      }
+    },
+    {
+      "id": "ba-01",
+      "name": "Nguyễn Minh Anh",
+      "role": "BA",
+      "roleTitle": "Business Analyst",
+      "avatarUrl": "https://api.dicebear.com/9.x/avataaars/svg?seed=BA-MinhAnh",
+      "shortBio": "Phân tích nghiệp vụ, làm rõ yêu cầu Stakeholder và chuẩn hóa Acceptance Criteria kiểm thử được.",
+      "skills": ["Requirement Analysis", "User Stories", "Acceptance Criteria", "Wireframing", "SRS / PRD"],
+      "experience": [
+        "Chuẩn hóa bộ User Story và Acceptance Criteria (AC1–AC5) cho dự án Website giới thiệu Team.",
+        "Làm rõ các trường dữ liệu bắt buộc và luồng liên hệ trực tiếp qua Gmail với Stakeholder."
+      ],
+      "featuredProjects": [
+        {
+          "name": "Website giới thiệu Team (PM, BA, FE, BE)",
+          "roleInProject": "Chuẩn hóa bộ AC chi tiết, luồng lọc vai trò và quy chuẩn hồ sơ thành viên.",
+          "techStack": ["PRD", "BPMN", "User Story Mapping"]
+        }
+      ],
+      "contactLinks": {
+        "email": "leluongthang861@gmail.com",
+        "github": "https://github.com/TLV1335",
+        "linkedin": "https://linkedin.com/in/minhanh-ba"
+      }
+    },
+    {
+      "id": "fe-01",
+      "name": "Trần Quốc Bảo",
+      "role": "FE",
+      "roleTitle": "Frontend Developer",
+      "avatarUrl": "https://api.dicebear.com/9.x/avataaars/svg?seed=FE-QuocBao",
+      "shortBio": "Xây dựng giao diện hiện đại, responsive mượt mà trên Desktop và Mobile với trải nghiệm người dùng tối ưu.",
+      "skills": ["TypeScript", "React", "Next.js", "Tailwind CSS", "Responsive UI"],
+      "experience": [
+        "Phát triển giao diện Hero, lưới 4 thẻ thành viên, bộ lọc vai trò và Modal xem chi tiết.",
+        "Xử lý trạng thái Loading skeleton và thông báo lỗi thân thiện khi gọi API."
+      ],
+      "featuredProjects": [
+        {
+          "name": "Website giới thiệu Team (PM, BA, FE, BE)",
+          "roleInProject": "Dựng UI responsive (4 cột Desktop / 1 cột Mobile), filter theo role và tích hợp API.",
+          "techStack": ["Next.js", "TypeScript", "Tailwind CSS"]
+        }
+      ],
+      "contactLinks": {
+        "email": "leluongthang861@gmail.com",
+        "github": "https://github.com/TLV1335",
+        "linkedin": "https://linkedin.com/in/quocbao-fe"
+      }
+    },
+    {
+      "id": "be-01",
+      "name": "Phạm Hoàng Nam",
+      "role": "BE",
+      "roleTitle": "Backend Developer",
+      "avatarUrl": "https://api.dicebear.com/9.x/avataaars/svg?seed=BE-HoangNam",
+      "shortBio": "Thiết kế cấu trúc dữ liệu và API ổn định, chuẩn hóa schema và hiệu năng phản hồi nhanh.",
+      "skills": ["REST API", "TypeScript / Go", "PostgreSQL", "Docker", "API Design"],
+      "experience": [
+        "Thiết kế schema thành viên và cung cấp endpoint lấy danh sách cũng như chi tiết hồ sơ theo ID.",
+        "Chuẩn hóa seed data cho 4 vai trò PM, BA, FE, BE và xử lý mã lỗi HTTP rõ ràng."
+      ],
+      "featuredProjects": [
+        {
+          "name": "Website giới thiệu Team (PM, BA, FE, BE)",
+          "roleInProject": "Thiết kế data model, REST API trả danh sách/chi tiết thành viên và seed data.",
+          "techStack": ["REST API", "JSON Schema", "Docker"]
+        }
+      ],
+      "contactLinks": {
+        "email": "leluongthang861@gmail.com",
+        "github": "https://github.com/TLV1335",
+        "linkedin": "https://linkedin.com/in/hoangnam-be"
+      }
+    }
+  ]
+}
